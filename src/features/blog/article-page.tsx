@@ -1,6 +1,6 @@
 import { useParams } from "wouter";
 import { NotFoundPage } from "@/app/not-found-page";
-import { BackLink } from "@/components/back-link";
+import { DetailBody, DetailPage } from "@/components/content/detail-page";
 import { lazyMarkdown } from "@/components/content/lazy-markdown";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
@@ -19,8 +19,7 @@ export function ArticlePage() {
 	if (!post || !Content) return <NotFoundPage />;
 	const related = posts.filter((item) => item.slug !== post.slug).slice(0, 2);
 	return (
-		<article className="mx-auto max-w-3xl rounded-2xl border border-border/70 bg-card/95 p-6 shadow-sm sm:p-10">
-			<BackLink href="/">All posts</BackLink>
+		<DetailPage backHref="/" backLabel="All posts">
 			<header className="pb-8">
 				<div className="mb-5 flex flex-wrap items-center gap-3 font-sans text-[11px] text-muted-foreground">
 					<span className="text-primary">{post.category}</span>
@@ -40,7 +39,9 @@ export function ArticlePage() {
 				)}
 			</header>
 			<Separator className="mb-10" />
-			<Content />
+			<DetailBody>
+				<Content />
+			</DetailBody>
 			<Separator className="mt-12" />
 			<div className="pt-6 text-sm text-muted-foreground">
 				Have a thought on this?{" "}
@@ -59,6 +60,6 @@ export function ArticlePage() {
 					<PostList posts={related} />
 				</section>
 			)}
-		</article>
+		</DetailPage>
 	);
 }

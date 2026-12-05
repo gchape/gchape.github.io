@@ -1,7 +1,7 @@
 import { profile } from "@/content/profile";
 import { site } from "@/content/site";
 import { posts } from "@/features/blog/content/posts";
-import { projectPages } from "@/features/portfolio/content/projects";
+import { projects } from "@/features/portfolio/content/projects";
 
 type PageMetadata = {
 	path: string;
@@ -24,7 +24,7 @@ export const pages: PageMetadata[] = [
 		path: "/portfolio",
 		title: `Projects — ${profile.name}`,
 		description:
-			"Explore Giorgi Chapidze's software projects: Zipwit, Velis, Beauty Code, Gym CRM, Weft, and research into software transactional memory in Clojure.",
+			"Explore Giorgi Chapidze's software projects: Bitumland, Velis, Beauty Code, Gym CRM, Weft, and research into software transactional memory in Clojure.",
 		schemaType: "CollectionPage",
 	},
 	{
@@ -38,7 +38,7 @@ export const pages: PageMetadata[] = [
 		path: "/certifications",
 		title: `Certifications — ${profile.name}`,
 		description:
-			"Giorgi Chapidze’s certificates in Java, Hibernate, Python, TypeScript, JavaScript, and Redis, with links to completed courses and credentials.",
+			"Giorgi Chapidze’s certificates in Java, Hibernate, Python, TypeScript, JavaScript, Redis, SEO, and analytics, with links to completed courses and credentials.",
 		schemaType: "CollectionPage",
 	},
 	...posts.map((post) => ({
@@ -49,15 +49,11 @@ export const pages: PageMetadata[] = [
 		date: post.date,
 		noindex: post.sample,
 	})),
-	...projectPages.map((project) => ({
+	...projects.map((project) => ({
 		path: `/portfolio/${project.slug}`,
 		title: `${project.title} — ${profile.name}`,
 		description: project.description,
-		schemaType: project.children
-			? "CollectionPage"
-			: project.category === "Research"
-				? "CreativeWork"
-				: "SoftwareSourceCode",
+		schemaType: project.category === "Research" ? "CreativeWork" : "SoftwareSourceCode",
 		repository: project.github,
 	})),
 ];

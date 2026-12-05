@@ -12,16 +12,16 @@ import { PostList } from "@/features/blog/components/post-list";
 import { SearchInput } from "@/features/blog/components/search-input";
 import { posts } from "@/features/blog/content/posts";
 
+const categories = ["All", ...new Set(posts.map((post) => post.category))];
+
 export default function BrowsePosts() {
 	const [category, setCategory] = useState("All");
 	const [query, setQuery] = useState("");
-	const categories = ["All", ...new Set(posts.map((post) => post.category))];
+	const search = query.trim().toLowerCase();
 	const visiblePosts = posts.filter(
 		(post) =>
 			(category === "All" || post.category === category) &&
-			`${post.title} ${post.description} ${post.category}`
-				.toLowerCase()
-				.includes(query.trim().toLowerCase()),
+			`${post.title} ${post.description} ${post.category}`.toLowerCase().includes(search),
 	);
 
 	return (

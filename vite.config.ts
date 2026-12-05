@@ -5,6 +5,8 @@ import matter from "gray-matter";
 import readingTime from "reading-time";
 import { defineConfig, type Plugin } from "vite";
 
+import { parsePostMetadata } from "./src/features/blog/content/post-metadata.ts";
+
 function preloadFonts(): Plugin {
 	const fonts = /(source-sans-3|playfair-display)-latin-wght-normal.*\.woff2$/;
 
@@ -45,7 +47,11 @@ function markdownContent(): Plugin {
 			if (!path.endsWith(".md") || (query && query !== "metadata")) return;
 			const { data, content } = matter(source);
 			if (query === "metadata") {
-				return `export default ${JSON.stringify({ attributes: data, minutes: Math.max(1, Math.ceil(readingTime(content).minutes)) })}`;
+				// gray-matter parses unquoted YAML timestamps as Date objects.
+				const date = data.date instanceof Date ? data.date.toJSON() : data.date;
+				const attributes = parsePostMetadata({ ...data, date }, path);
+				const minutes = Math.max(1, Math.ceil(readingTime(content).minutes));
+				return `export default ${JSON.stringify({ attributes, minutes })}`;
 			}
 			return `export default ${JSON.stringify(content)}`;
 		},

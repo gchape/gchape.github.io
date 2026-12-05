@@ -2,7 +2,7 @@ import { Document, Font, Link, Page, StyleSheet, Text, View } from "@react-pdf/r
 import { beautyCodeWork, education, training } from "@/content/experience";
 import { profile } from "@/content/profile";
 import { site } from "@/content/site";
-import { projectPages, projects } from "@/features/portfolio/content/projects";
+import { projects } from "@/features/portfolio/content/projects";
 import { gymCrm } from "@/features/portfolio/content/projects/gym-crm";
 
 export const resumeFontFamily = "Source Sans 3";
@@ -11,7 +11,7 @@ Font.registerHyphenationCallback((word) => [word]);
 
 const ink = "#111111";
 const muted = "#444444";
-const resumeProjects = new Set(["zipwit", "velis", "weft"]);
+const resumeProjects = new Set(["bitumland", "velis", "weft"]);
 const internship = training.find(({ org }) => org === "EPAM Lab");
 const ongoingTraining = training.filter(({ status }) => status === "Ongoing");
 const styles = StyleSheet.create({
@@ -143,13 +143,7 @@ export function ResumeDocument() {
 										{project.title}
 									</Link>
 								</Text>
-								<Text style={styles.metadata}>
-									{(project.slug === "zipwit"
-										? (projectPages.find(({ slug }) => slug === "zipwit-shop")?.tags ??
-											project.tags)
-										: project.tags
-									).join(", ")}
-								</Text>
+								<Text style={styles.metadata}>{project.tags.join(", ")}</Text>
 							</View>
 							<Bullets items={project.resumeHighlights ?? []} />
 						</View>

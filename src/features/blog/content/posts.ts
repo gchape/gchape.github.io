@@ -1,4 +1,4 @@
-import { type PostMetadata, parsePostMetadata } from "@/features/blog/content/post-metadata";
+import type { PostMetadata } from "@/features/blog/content/post-metadata";
 
 export type Post = PostMetadata & {
 	slug: string;
@@ -6,7 +6,7 @@ export type Post = PostMetadata & {
 };
 
 type PostSource = {
-	attributes: unknown;
+	attributes: PostMetadata;
 	minutes: number;
 };
 
@@ -18,7 +18,7 @@ const files = import.meta.glob<PostSource>("./posts/*.md", {
 
 export const posts: Post[] = Object.entries(files)
 	.map(([path, { attributes, minutes }]) => ({
-		...parsePostMetadata(attributes, path),
+		...attributes,
 		slug: path.slice(path.lastIndexOf("/") + 1, -3),
 		minutes,
 	}))

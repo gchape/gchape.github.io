@@ -9,6 +9,8 @@
 		"includes": [
 			"**",
 			"!!**/node_modules",
+			"!!.agents",
+			"!!skills-lock.json",
 			"!!**/dist",
 			"!!**/dist-ssr",
 			"!!**/coverage",

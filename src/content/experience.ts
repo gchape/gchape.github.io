@@ -1,8 +1,7 @@
-export const zipwitOrganization = {
-	name: "Zipwit",
-	github: "https://github.com/zipwit",
-	summary:
-		"Zipwit is my ecommerce organization: a shared home for projects that connect product discovery, shopping, and commerce operations.",
+export const bitumlandOrganization = {
+	name: "Bitumland",
+	github: "https://github.com/bitumland",
+	summary: "Bitumland brings curated U.S. outlet deals to shoppers in Georgia.",
 };
 
 export const beautyCodeWork = {

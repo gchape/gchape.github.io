@@ -3,7 +3,7 @@ import { Panel } from "@/components/panel";
 import { SocialLinks } from "@/components/social-links";
 import { ExternalLink, linkClass, TextLink } from "@/components/text-link";
 import { Badge } from "@/components/ui/badge";
-import { beautyCodeWork, education, training, zipwitOrganization } from "@/content/experience";
+import { beautyCodeWork, bitumlandOrganization, education, training } from "@/content/experience";
 import { profile } from "@/content/profile";
 
 import { AboutSection } from "./components/about-section";
@@ -67,13 +67,17 @@ export function AboutPage() {
 						<TextLink href="/portfolio">See these tools in my projects</TextLink>
 					</p>
 				</AboutSection>
-				<AboutSection id="zipwit" title={zipwitOrganization.name} subtitle="Ecommerce organization">
-					<p>{zipwitOrganization.summary}</p>
+				<AboutSection
+					id="bitumland"
+					title={bitumlandOrganization.name}
+					subtitle="Cross-border ecommerce"
+				>
+					<p>{bitumlandOrganization.summary}</p>
 					<p>
-						<TextLink href="/portfolio/zipwit">Explore Zipwit projects</TextLink>
+						<TextLink href="/portfolio/bitumland">Explore Bitumland</TextLink>
 					</p>
 					<p>
-						<ExternalLink href={zipwitOrganization.github}>Zipwit on GitHub</ExternalLink>
+						<ExternalLink href={bitumlandOrganization.github}>Bitumland on GitHub</ExternalLink>
 					</p>
 				</AboutSection>
 				<AboutSection id="beautycode" title="Beauty Code" subtitle={beautyCodeWork.role}>

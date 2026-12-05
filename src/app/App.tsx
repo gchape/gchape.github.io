@@ -70,7 +70,7 @@ export default function App() {
 							</p>
 						}
 					>
-						<div className="motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-1 motion-safe:fill-mode-both motion-safe:duration-500 motion-safe:ease-smooth">
+						<div className="motion-safe:animate-in motion-safe:fade-in motion-safe:fill-mode-both motion-safe:duration-500 motion-safe:ease-smooth">
 							<Switch>
 								<Route path="/" component={BlogPage} />
 								<Route path="/portfolio" component={PortfolioPage} />
