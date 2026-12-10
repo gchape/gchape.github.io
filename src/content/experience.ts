@@ -1,7 +1,8 @@
-export const bitumlandOrganization = {
-	name: "Bitumland",
-	github: "https://github.com/bitumland",
-	summary: "Bitumland brings curated U.S. outlet deals to shoppers in Georgia.",
+export const scoutelleProject = {
+	name: "Scoutelle",
+	github: "https://github.com/scoutelle/scoutelle",
+	summary:
+		"Scoutelle is a bilingual storefront for U.S. outlet deals, with prices and checkout in Georgian lari.",
 };
 
 export const beautyCodeWork = {

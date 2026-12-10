@@ -1,13 +1,13 @@
 import { bachelorThesis } from "./projects/bachelor-thesis";
 import { beautyCode } from "./projects/beautycode";
-import { bitumland } from "./projects/bitumland";
 import { gymCrm } from "./projects/gym-crm";
+import { scoutelle } from "./projects/scoutelle";
 import { velis } from "./projects/velis";
 import { weft } from "./projects/weft";
 
 export type { Project } from "./project";
 
-export const projects = [bitumland, velis, beautyCode, gymCrm, weft, bachelorThesis];
+export const projects = [scoutelle, velis, beautyCode, gymCrm, weft, bachelorThesis];
 
 export const themes = [
 	{
@@ -20,7 +20,7 @@ export const themes = [
 	},
 	{
 		title: "Applications and APIs",
-		text: "Bitumland’s cross-border storefront, Beauty Code’s production storefront, and Gym CRM’s Java backend with relational persistence and Kafka-driven workload tracking.",
+		text: "Scoutelle’s cross-border storefront, Beauty Code’s production storefront, and Gym CRM’s Java backend with relational persistence and Kafka-driven workload tracking.",
 	},
 ];
 

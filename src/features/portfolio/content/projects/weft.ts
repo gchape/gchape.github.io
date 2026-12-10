@@ -14,7 +14,7 @@ export const weft: Project = {
 	github: "https://github.com/gchape/weft",
 	image: {
 		src: "/images/projects/weft-1280.webp",
-		alt: "Weft — concurrent threads woven together.",
+		alt: "Weft logo with concurrent threads woven together.",
 		width: 1280,
 		height: 427,
 	},

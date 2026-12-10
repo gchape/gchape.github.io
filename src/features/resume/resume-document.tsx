@@ -11,7 +11,7 @@ Font.registerHyphenationCallback((word) => [word]);
 
 const ink = "#111111";
 const muted = "#444444";
-const resumeProjects = new Set(["bitumland", "velis", "weft"]);
+const resumeProjects = new Set(["scoutelle", "velis", "weft"]);
 const internship = training.find(({ org }) => org === "EPAM Lab");
 const ongoingTraining = training.filter(({ status }) => status === "Ongoing");
 const styles = StyleSheet.create({
@@ -77,7 +77,7 @@ function Bullets({ items }: { items: string[] }) {
 
 export function ResumeDocument() {
 	return (
-		<Document title={`${profile.name} — Resume`} author={profile.name} language="en">
+		<Document title={`${profile.name}, Resume`} author={profile.name} language="en">
 			<Page size="A4" style={styles.page}>
 				<View>
 					<Text style={styles.name}>{profile.name}</Text>
@@ -106,7 +106,7 @@ export function ResumeDocument() {
 							<Link style={styles.link} src="https://beautycode.com.ge">
 								Beauty Code
 							</Link>
-							{` — ${beautyCodeWork.role}`}
+							{`, ${beautyCodeWork.role}`}
 						</Text>
 						<Text style={styles.metadata}>{beautyCodeWork.dateRange}</Text>
 					</View>
@@ -117,7 +117,7 @@ export function ResumeDocument() {
 					<View style={styles.internship} wrap={false}>
 						<View style={styles.heading}>
 							<Text style={styles.title}>
-								{internship.org} — {internship.title}
+								{internship.org}, {internship.title}
 							</Text>
 							<Text style={styles.metadata}>{internship.dateRange ?? internship.status}</Text>
 						</View>
@@ -153,7 +153,7 @@ export function ResumeDocument() {
 				</Text>
 				<View style={styles.education} wrap={false}>
 					<Text>
-						<Text style={styles.title}>{education.school}</Text> — {education.degree}
+						<Text style={styles.title}>{education.school}</Text>, {education.degree}
 					</Text>
 					<Text style={styles.metadata}>
 						<Link style={styles.link} src={`${site.url}/portfolio/bachelor-thesis`}>
@@ -164,7 +164,7 @@ export function ResumeDocument() {
 				{ongoingTraining.map((item) => (
 					<View key={item.title} style={styles.heading} wrap={false}>
 						<Text style={styles.credential}>
-							<Text style={styles.title}>{item.org}</Text> — {item.title}
+							<Text style={styles.title}>{item.org}</Text>, {item.title}
 						</Text>
 						<Text style={styles.date}>{item.dateRange ?? item.status}</Text>
 					</View>

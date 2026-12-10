@@ -146,7 +146,7 @@ Project promo images live in `public/images/projects/` as one WebP per project. 
 
 - Contact links: `src/content/profile.ts`.
 - Skills & tools: edit `profile.skills` in `src/content/profile.ts`. Each group has a `label` and an `items` list. The About page (`/about/#skills`) and generated resume use the same list; rebuild to update the PDF.
-- Education, training, Bitumland plans, and Beauty Code role: `src/content/experience.ts`.
+- Education, training, Scoutelle overview, and Beauty Code role: `src/content/experience.ts`.
 - Introduction and About copy: `src/features/blog/blog-page.tsx` and `src/features/about/about-page.tsx`.
 - Light and dark colors: `src/index.css`.
 

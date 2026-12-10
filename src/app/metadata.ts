@@ -22,9 +22,9 @@ export const pages: PageMetadata[] = [
 	},
 	{
 		path: "/portfolio",
-		title: `Projects — ${profile.name}`,
+		title: `Projects | ${profile.name}`,
 		description:
-			"Explore Giorgi Chapidze's software projects: Bitumland, Velis, Beauty Code, Gym CRM, Weft, and research into software transactional memory in Clojure.",
+			"Explore Giorgi Chapidze's software projects: Scoutelle, Velis, Beauty Code, Gym CRM, Weft, and research into software transactional memory in Clojure.",
 		schemaType: "CollectionPage",
 	},
 	{
@@ -36,14 +36,14 @@ export const pages: PageMetadata[] = [
 	},
 	{
 		path: "/certifications",
-		title: `Certifications — ${profile.name}`,
+		title: `Certifications | ${profile.name}`,
 		description:
 			"Giorgi Chapidze’s certificates in Java, Hibernate, Python, TypeScript, JavaScript, Redis, SEO, and analytics, with links to completed courses and credentials.",
 		schemaType: "CollectionPage",
 	},
 	...posts.map((post) => ({
 		path: `/blog/${post.slug}`,
-		title: `${post.title} — ${profile.name}`,
+		title: `${post.title} | ${profile.name}`,
 		description: post.description,
 		schemaType: "BlogPosting",
 		date: post.date,
@@ -51,7 +51,7 @@ export const pages: PageMetadata[] = [
 	})),
 	...projects.map((project) => ({
 		path: `/portfolio/${project.slug}`,
-		title: `${project.title} — ${profile.name}`,
+		title: `${project.title} | ${profile.name}`,
 		description: project.description,
 		schemaType: project.category === "Research" ? "CreativeWork" : "SoftwareSourceCode",
 		repository: project.github,
@@ -63,7 +63,7 @@ export function getPageMetadata(path: string): PageMetadata {
 	return (
 		pages.find((page) => page.path === normalized) ?? {
 			path: "/404.html",
-			title: `Page not found — ${profile.name}`,
+			title: `Page not found | ${profile.name}`,
 			description: "This page could not be found. Browse Giorgi Chapidze's blog and portfolio.",
 			schemaType: "WebPage",
 			noindex: true,

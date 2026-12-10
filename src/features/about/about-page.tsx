@@ -3,7 +3,7 @@ import { Panel } from "@/components/panel";
 import { SocialLinks } from "@/components/social-links";
 import { ExternalLink, linkClass, TextLink } from "@/components/text-link";
 import { Badge } from "@/components/ui/badge";
-import { beautyCodeWork, bitumlandOrganization, education, training } from "@/content/experience";
+import { beautyCodeWork, education, scoutelleProject, training } from "@/content/experience";
 import { profile } from "@/content/profile";
 
 import { AboutSection } from "./components/about-section";
@@ -68,16 +68,16 @@ export function AboutPage() {
 					</p>
 				</AboutSection>
 				<AboutSection
-					id="bitumland"
-					title={bitumlandOrganization.name}
+					id="scoutelle"
+					title={scoutelleProject.name}
 					subtitle="Cross-border ecommerce"
 				>
-					<p>{bitumlandOrganization.summary}</p>
+					<p>{scoutelleProject.summary}</p>
 					<p>
-						<TextLink href="/portfolio/bitumland">Explore Bitumland</TextLink>
+						<TextLink href="/portfolio/scoutelle">Explore Scoutelle</TextLink>
 					</p>
 					<p>
-						<ExternalLink href={bitumlandOrganization.github}>Bitumland on GitHub</ExternalLink>
+						<ExternalLink href={scoutelleProject.github}>Scoutelle on GitHub</ExternalLink>
 					</p>
 				</AboutSection>
 				<AboutSection id="beautycode" title="Beauty Code" subtitle={beautyCodeWork.role}>
