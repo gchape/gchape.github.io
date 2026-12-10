@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 514" role="img" aria-labelledby="title desc">
+  <title id="title">Scoutelle deal and order flow</title>
+  <desc id="desc">A research agent publishes vetted deals to the storefront. The Go API verifies price and stock before Keepz payment. Confirmed payments queue fulfillment in PostgreSQL. An operator approves in Telegram, completes retailer checkout, and Scoutelle records the order.</desc>
+  <g fill="#edf4fa" stroke="#416b86">
+    <rect x="45" y="12" width="450" height="42" rx="8"/>
+    <rect x="45" y="76" width="450" height="42" rx="8"/>
+    <rect x="45" y="140" width="450" height="42" rx="8"/>
+    <rect x="45" y="204" width="450" height="42" rx="8"/>
+    <rect x="45" y="268" width="450" height="42" rx="8"/>
+    <rect x="45" y="332" width="450" height="42" rx="8"/>
+    <rect x="45" y="396" width="450" height="42" rx="8"/>
+    <rect x="45" y="460" width="450" height="42" rx="8"/>
+  </g>
+  <g fill="none" stroke="#416b86" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M270 57v15m-4-4 4 4 4-4"/>
+    <path d="M270 121v15m-4-4 4 4 4-4"/>
+    <path d="M270 185v15m-4-4 4 4 4-4"/>
+    <path d="M270 249v15m-4-4 4 4 4-4"/>
+    <path d="M270 313v15m-4-4 4 4 4-4"/>
+    <path d="M270 377v15m-4-4 4 4 4-4"/>
+    <path d="M270 441v15m-4-4 4 4 4-4"/>
+  </g>
+  <g fill="#162e40" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="600">
+    <text x="270" y="39">LangGraph and Gemini research outlet deals</text>
+    <text x="270" y="103">Storefront lists vetted offers</text>
+    <text x="270" y="167">Go API rechecks price and stock</text>
+    <text x="270" y="231">Keepz confirms payment in GEL</text>
+    <text x="270" y="295">PostgreSQL records the order and queues fulfillment</text>
+    <text x="270" y="359">Operator reviews the retailer total in Telegram</text>
+    <text x="270" y="423">Operator pays on the retailer&#x27;s site</text>
+    <text x="270" y="487">Scoutelle records the retailer order number</text>
+  </g>
+</svg>
